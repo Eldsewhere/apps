@@ -2,7 +2,7 @@
 
 An app drawer linking to:
 
-- [Departures](https://eldsewhere.github.io/departures/)
+- [Porto Departures](https://eldsewhere.github.io/departures/)
 - [Porto Urban Operations](https://eldsewhere.github.io/porto-urban-operations/)
 - [Maus Caminhos](https://eldsewhere.github.io/mauscaminhos/)
 - [Adnothed](https://eldsewhere.github.io/adnothed2/)

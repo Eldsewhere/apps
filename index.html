@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Apps</title>
+<meta name="theme-color" content="#161b22">
+<style>
+  :root { --bg: #0d1117; --card: #161b22; --border: #30363d; --text: #e6edf3; --muted: #8b949e; --accent: #58a6ff; }
+  @media (prefers-color-scheme: light) {
+    :root { --bg: #f6f8fa; --card: #fff; --border: #d0d7de; --text: #1f2328; --muted: #59636e; --accent: #0969da; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; min-height: 100vh; background: var(--bg); color: var(--text);
+         font: 15px/1.4 system-ui, -apple-system, "Segoe UI", sans-serif;
+         display: flex; flex-direction: column; align-items: center; padding: 48px 20px; }
+  h1 { font-size: 22px; font-weight: 600; margin: 0 0 32px; }
+  .drawer { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 20px; width: 100%; max-width: 640px; }
+  a.app { display: flex; flex-direction: column; align-items: center; gap: 10px; padding: 22px 12px 16px;
+          background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+          color: inherit; text-decoration: none; transition: transform .12s, border-color .12s; }
+  a.app:hover, a.app:focus-visible { transform: translateY(-2px); border-color: var(--accent); outline: none; }
+  a.app img { width: 64px; height: 64px; border-radius: 14px; }
+  .name { font-weight: 600; text-align: center; }
+  .desc { font-size: 12.5px; color: var(--muted); text-align: center; }
+</style>
+</head>
+<body>
+<h1>Apps</h1>
+<nav class="drawer">
+  <a class="app" href="https://eldsewhere.github.io/departures/">
+    <img src="https://eldsewhere.github.io/departures/icon-192.png" alt="">
+    <span class="name">Departures</span>
+    <span class="desc">Next STCP and Metro departures near you</span>
+  </a>
+  <a class="app" href="https://eldsewhere.github.io/porto-urban-operations/">
+    <img src="https://eldsewhere.github.io/porto-urban-operations/icon-192.png" alt="">
+    <span class="name">Porto Urban Explorations</span>
+    <span class="desc">Construction and planning across Porto</span>
+  </a>
+  <a class="app" href="https://eldsewhere.github.io/mauscaminhos/">
+    <img src="https://eldsewhere.github.io/mauscaminhos/icon-192.png" alt="">
+    <span class="name">Maus Caminhos</span>
+    <span class="desc">Walking trails in Porto</span>
+  </a>
+</nav>
+</body>
+</html>

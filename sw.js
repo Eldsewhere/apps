@@ -1,7 +1,7 @@
 // Service worker: makes the page installable and lets it open offline.
 // Same-origin files (the page, its icons, and the apps' icons it shows) are fetched network first,
 // so changes show at once; the last copy is used when offline.
-const CACHE = "eldsewhere-apps-v1";
+const CACHE = "eldsewhere-apps-v2";
 const SHELL = [
   "./", "index.html", "manifest.webmanifest",
   "icon.svg", "icon-192.png", "icon-512.png", "apple-touch-icon.png",

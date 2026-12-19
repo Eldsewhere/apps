@@ -1,7 +1,7 @@
 {
   "name": "Eldsewhere Apps",
   "short_name": "Apps",
-  "description": "Links to Porto Departures, Porto Urban Operations, Maus Caminhos and Adnothed.",
+  "description": "Links to Porto Departures, Porto Urban Operations, Maus Caminhos, Adnothed and Favorite Album Timeline.",
   "lang": "en",
   "start_url": "./",
   "scope": "./",

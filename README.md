@@ -7,5 +7,6 @@ An app drawer linking to:
 - [Maus Caminhos](https://eldsewhere.github.io/mauscaminhos/)
 - [Adnothed](https://eldsewhere.github.io/adnothed2/)
 - [Favorite Album Timeline](https://eldsewhere.github.io/album-timeline/)
+- [Fantasy Rail](https://eldsewhere.github.io/fantasy-rail/)
 
 Published at <https://eldsewhere.github.io/apps/> by `.github/workflows/pages.yml`.
